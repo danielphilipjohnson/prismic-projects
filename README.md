@@ -1,13 +1,12 @@
-# Prismic Slice Machine & Nuxt.js Boilerplate
-> [Nuxt.js](https://nuxtjs.org/) & Slice Machine boilerplate project with content managed in [Prismic](https://prismic.io) and components built with Slice Machine
+# Prismic Projects: Learning Archive
 
-## Check out the dedicated article series to get this project up and running
-> [Learn how to use this boilerplate to build a project from scratch](https://prismic.io/docs/technologies/tutorial-series-introduction-nuxtjs)
+Nuxt and Prismic headless CMS projects with custom types and slice components.
 
-### Learn more about using Prismic with Nuxt.js
+## Status
 
-[Prismic + Nuxt.js documentation.](https://prismic.io/docs/technologies/nuxtjs)
+Superseded by portfolio-zen, the Next.js site at danielphilipjohnson.com. Kept public as a record of the headless CMS era.
 
-### License
+## About the author
 
-Read the [LICENSE](./LICENSE)
+Daniel Philip Johnson, senior frontend engineer moving into AI engineering, based in Truro, Cornwall, UK.
+[GitHub profile](https://github.com/danielphilipjohnson) · [Website](https://danielphilipjohnson.com)
